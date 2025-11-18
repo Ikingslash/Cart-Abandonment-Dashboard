@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cart Abandonment Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <section class="dashboard">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="logo-container">
+          <h1>Abandonment Analyzer</h1>
+        </div>
+        <nav class="menu">
+          <a href="#"><i class="fa-solid fa-chart-bar"></i> Overview</a>
+          <a href="#"><i class="fa-solid fa-cart-plus"></i> Abandoned Carts</a>
+          <a href="#"
+            ><i class="fa-solid fa-envelope-open-text"></i> Recovery Emails</a
+          >
+          <a href="#"><i class="fa-solid fa-user-check"></i> Customers</a>
+          <a href="#"><i class="fa-solid fa-gear"></i> Settings</a>
+        </nav>
+        <div class="logout">
+          <a href="#"
+            ><i class="fa-solid fa-arrow-right-from-bracket"></i> Logout</a
+          >
+        </div>
+      </aside>
+
+      <!-- Main content -->
+      <main class="main-content-dashboard">
+        <!-- Header -->
+        <header class="header-container">
+          <div class="left-header-container">
+            <form>
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <input type="text" placeholder="Search abandoned carts..." />
+            </form>
+          </div>
+          <div class="right-header-container">
+            <i class="fa-solid fa-bell"></i>
+          </div>
+        </header>
+
+        <!-- Body filters & list -->
+        <div class="filters">
+          <button class="active">All</button>
+          <button>Not Contacted</button>
+          <button>Contacted</button>
+          <button>Recovered</button>
+          <button>High Value</button>
+        </div>
+
+        <section class="abandonment-list-container">
+          <h2>Abandoned Cart Details</h2>
+          <table class="abandonment-table">
+            <thead>
+              <tr>
+                <th><input type="checkbox" /></th>
+                <th>Customer</th>
+                <th>Products Left</th>
+                <th>Cart Value</th>
+                <th>Email Sent</th>
+                <th>Recovery Status</th>
+                <th>Last Contact</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><input type="checkbox" /></td>
+                <td>Sarah Johnson</td>
+                <td>Wireless Headphones, Case</td>
+                <td>$320</td>
+                <td><span class="tag yes">Yes</span></td>
+                <td><span class="tag pending">Pending</span></td>
+                <td>Oct 16, 2025</td>
+              </tr>
+              <tr>
+                <td><input type="checkbox" /></td>
+                <td>Michael Brown</td>
+                <td>Gaming Mouse</td>
+                <td>$75</td>
+                <td><span class="tag no">No</span></td>
+                <td><span class="tag not-contacted">Not Contacted</span></td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <td><input type="checkbox" /></td>
+                <td>Lisa Wong</td>
+                <td>Smart Watch, Strap</td>
+                <td>$210</td>
+                <td><span class="tag yes">Yes</span></td>
+                <td><span class="tag recovered">Recovered</span></td>
+                <td>Oct 15, 2025</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <!-- Summary Metrics -->
+          <div class="summary-metrics">
+            <div class="metric">
+              <h3>Abandonment Rate</h3>
+              <p>70% industry average</p>
+              <span class="value">72%</span>
+            </div>
+            <div class="metric">
+              <h3>Estimated Loss</h3>
+              <p>Value of carts left unpaid</p>
+              <span class="value">$48,500</span>
+            </div>
+            <div class="metric">
+              <h3>Recovery Rate</h3>
+              <p>% of abandoned carts converted after email</p>
+              <span class="value">4.5%</span>
+            </div>
+          </div>
+        </section>
+      </main>
+    </section>
+  </body>
+</html>
